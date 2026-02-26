@@ -19,12 +19,12 @@ export default function RootLayout({ children }) {
         <Toaster
           position="top-right"
           toastOptions={{
-            duration: 3500,
+            duration: 3000,
             style: {
-              background: "#1A1D2E",
-              color: "#F1F5F9",
+              background: "#1F2937",
+              color: "#F9FAFB",
               borderRadius: "12px",
-              border: "1px solid #2A2D3E",
+              border: "1px solid rgba(6,182,212,0.2)",
               fontFamily: "Inter, sans-serif",
               fontSize: "14px",
               padding: "12px 16px",

@@ -22,6 +22,6 @@ export const INITIAL_QUEUE = [
 
 export const INITIAL_STAFF = [
   { id: "s1", name: "Priya Patel", status: "AVAILABLE", avatar: "P", avatarColor: "#06B6D4", skills: ["Haircut","Facial","Spa"],       serving: null },
-  { id: "s2", name: "Ravi Kumar",  status: "SERVING",   avatar: "R", avatarColor: "#EF4444", skills: ["Haircut","Shave","Hair Color"], serving: "q7" },
+  { id: "s2", name: "Ravi Kumar",  status: "SERVING",   avatar: "R", avatarColor: "#EF4444", skills: ["Haircut","Shave","Hair Color"], serving: "q7"  },
   { id: "s3", name: "Anita Roy",   status: "AVAILABLE", avatar: "A", avatarColor: "#8B5CF6", skills: ["Manicure","Facial","Spa"],      serving: null },
 ];
